@@ -1,55 +1,55 @@
 [
   {
     "full_name": "ratatui/ratatui",
-    "stargazers_count": 23569,
-    "open_issues_count": 195,
-    "forks_count": 847
+    "stargazers_count": 23601,
+    "open_issues_count": 185,
+    "forks_count": 849
   },
   {
     "full_name": "bevyengine/bevy",
-    "stargazers_count": 50361,
-    "open_issues_count": 3639,
-    "forks_count": 5177
+    "stargazers_count": 50476,
+    "open_issues_count": 3625,
+    "forks_count": 5190
   },
   {
     "full_name": "hexops/mach",
-    "stargazers_count": 4869,
+    "stargazers_count": 4867,
     "open_issues_count": 165,
     "forks_count": 206
   },
   {
     "full_name": "ghostty-org/ghostty",
-    "stargazers_count": 65156,
-    "open_issues_count": 281,
-    "forks_count": 4052
+    "stargazers_count": 65194,
+    "open_issues_count": 286,
+    "forks_count": 4072
   },
   {
     "full_name": "nksaraf/vinxi",
-    "stargazers_count": 2797,
+    "stargazers_count": 2795,
     "open_issues_count": 123,
-    "forks_count": 102
+    "forks_count": 101
   },
   {
     "full_name": "docker-library/official-images",
-    "stargazers_count": 7063,
-    "open_issues_count": 48,
-    "forks_count": 2556
+    "stargazers_count": 7066,
+    "open_issues_count": 52,
+    "forks_count": 2555
   },
   {
     "full_name": "CopilotC-Nvim/CopilotChat.nvim",
-    "stargazers_count": 3642,
-    "open_issues_count": 28,
+    "stargazers_count": 3643,
+    "open_issues_count": 29,
     "forks_count": 175
   },
   {
     "full_name": "syumai/workers-go",
-    "stargazers_count": 1197,
-    "open_issues_count": 42,
+    "stargazers_count": 1199,
+    "open_issues_count": 43,
     "forks_count": 86
   },
   {
     "full_name": "gleam-lang/awesome-gleam",
-    "stargazers_count": 2072,
+    "stargazers_count": 2073,
     "open_issues_count": 29,
     "forks_count": 113
   },
@@ -57,23 +57,23 @@
     "full_name": "gleam-wisp/wisp",
     "stargazers_count": 1507,
     "open_issues_count": 20,
-    "forks_count": 75
+    "forks_count": 74
   },
   {
     "full_name": "gleam-lang/gleam",
-    "stargazers_count": 22205,
-    "open_issues_count": 216,
-    "forks_count": 1056
+    "stargazers_count": 22135,
+    "open_issues_count": 229,
+    "forks_count": 1053
   },
   {
     "full_name": "kilimchoi/engineering-blogs",
-    "stargazers_count": 39127,
-    "open_issues_count": 153,
-    "forks_count": 2083
+    "stargazers_count": 39139,
+    "open_issues_count": 154,
+    "forks_count": 2084
   },
   {
     "full_name": "contourpy/contourpy",
-    "stargazers_count": 117,
+    "stargazers_count": 118,
     "open_issues_count": 14,
     "forks_count": 35
   },
@@ -85,9 +85,9 @@
   },
   {
     "full_name": "serde-rs/serde",
-    "stargazers_count": 11179,
-    "open_issues_count": 415,
-    "forks_count": 1155
+    "stargazers_count": 11144,
+    "open_issues_count": 414,
+    "forks_count": 1161
   },
   {
     "full_name": "Equilibris/nx.nvim",
@@ -97,15 +97,15 @@
   },
   {
     "full_name": "opentofu/manifesto",
-    "stargazers_count": 35527,
+    "stargazers_count": 35521,
     "open_issues_count": 20,
     "forks_count": 1016
   },
   {
     "full_name": "rust-lang/rustlings",
-    "stargazers_count": 65001,
-    "open_issues_count": 36,
-    "forks_count": 11296
+    "stargazers_count": 65059,
+    "open_issues_count": 37,
+    "forks_count": 11301
   },
   {
     "full_name": "basti-app/basti",
@@ -115,15 +115,15 @@
   },
   {
     "full_name": "smol-ai/developer",
-    "stargazers_count": 12165,
+    "stargazers_count": 12166,
     "open_issues_count": 90,
-    "forks_count": 1064
+    "forks_count": 1063
   },
   {
     "full_name": "DefinitelyTyped/DefinitelyTyped",
-    "stargazers_count": 51525,
+    "stargazers_count": 51523,
     "open_issues_count": 830,
-    "forks_count": 30289
+    "forks_count": 30277
   },
   {
     "full_name": "seb-cr/node-scripting",
@@ -135,48 +135,48 @@
     "full_name": "swyxio/ai-notes",
     "stargazers_count": 6256,
     "open_issues_count": 11,
-    "forks_count": 561
+    "forks_count": 564
   },
   {
     "full_name": "hudl/open-data",
-    "stargazers_count": 3884,
+    "stargazers_count": 3891,
     "open_issues_count": 65,
     "forks_count": 1004
   },
   {
     "full_name": "LazyVim/LazyVim",
-    "stargazers_count": 27980,
-    "open_issues_count": 90,
+    "stargazers_count": 27998,
+    "open_issues_count": 92,
     "forks_count": 1839
   },
   {
     "full_name": "anuraghazra/github-readme-stats",
-    "stargazers_count": 79840,
-    "open_issues_count": 296,
-    "forks_count": 38351
+    "stargazers_count": 79844,
+    "open_issues_count": 297,
+    "forks_count": 38343
   },
   {
     "full_name": "microsoft/TypeScript",
-    "stargazers_count": 112060,
-    "open_issues_count": 5344,
-    "forks_count": 14528
+    "stargazers_count": 112053,
+    "open_issues_count": 5357,
+    "forks_count": 14348
   },
   {
     "full_name": "skeletonlabs/skeleton",
-    "stargazers_count": 6100,
-    "open_issues_count": 35,
-    "forks_count": 391
+    "stargazers_count": 6101,
+    "open_issues_count": 37,
+    "forks_count": 390
   },
   {
     "full_name": "leptos-rs/leptos",
-    "stargazers_count": 21618,
-    "open_issues_count": 119,
-    "forks_count": 934
+    "stargazers_count": 21632,
+    "open_issues_count": 116,
+    "forks_count": 933
   },
   {
     "full_name": "jesseduffield/lazydocker",
-    "stargazers_count": 53626,
-    "open_issues_count": 320,
-    "forks_count": 1801
+    "stargazers_count": 53611,
+    "open_issues_count": 322,
+    "forks_count": 1802
   }
 ]
